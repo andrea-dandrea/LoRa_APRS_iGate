@@ -51,6 +51,5 @@
     #define HAS_GPS
     #define GPS_RX                  12
     #define GPS_TX                  34
-    #define GPS_BAUDRATE            115200
 
 #endif
