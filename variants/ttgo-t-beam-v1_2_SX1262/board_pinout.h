@@ -35,6 +35,7 @@
 
     //  Display
     #define HAS_DISPLAY
+    #define HAS_SH1106
 
     #undef  OLED_SDA
     #undef  OLED_SCL
