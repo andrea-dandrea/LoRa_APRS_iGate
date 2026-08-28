@@ -1,5 +1,5 @@
 {
-    "callsign": "NOCALL-10",
+    "callsign": "EA5JDG-10",
     "wifi": {
         "autoAP": {
             "password": "1234567890",
@@ -20,7 +20,7 @@
     },
     "aprs_is": {
         "active": false,
-        "passcode": "XYZVW",
+        "passcode": "18350",
         "server": "rotate.aprs2.net",
         "port": 14580,
         "filter": "m/10",
