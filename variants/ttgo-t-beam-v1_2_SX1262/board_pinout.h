@@ -49,6 +49,7 @@
 
     //  GPS
     #define HAS_GPS
+    #define GPS_BAUDRATE           9600
     #define GPS_RX                  12
     #define GPS_TX                  34
 
